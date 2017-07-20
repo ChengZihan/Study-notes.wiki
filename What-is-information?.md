@@ -1,6 +1,9 @@
 <script type="text/javascript"async     
- src="//cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML">    
+
+ src="//cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML">   
+ 
 </script>  
+
  
 1.Information contained in a physical system = the minimum number of yes/no question you need to get answered to fully specify the system.  
 
