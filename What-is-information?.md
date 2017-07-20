@@ -9,4 +9,4 @@
 
 2.(Information theory) Information is uncertainty of a probability distribution function.(corresponding to negative information entropy)
 
-
+$m=e^3$
